@@ -7,8 +7,6 @@ cask "lockedin" do
   desc "Ambient time tracker that splits your day between you and your AI agents"
   homepage "https://github.com/itspavel/lockedin"
 
-  depends_on macos: ">= :sonoma"
-
   app "LockedIn.app"
 
   caveats <<~EOS
