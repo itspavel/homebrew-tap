@@ -1,6 +1,6 @@
 cask "lockedin" do
-  version "0.3.0"
-  sha256 "fb9b899a3bce5d4b765cfb374dd47fb8f2173cb2983e53800858bd469196b96f"
+  version "0.3.1"
+  sha256 "6a1964bb66200bfa7ba98567026e7b5aeb11a0049e156adff41de6175d281921"
 
   url "https://github.com/itspavel/lockedin/releases/download/v#{version}/LockedIn-#{version}.dmg"
   name "LockedIn"
